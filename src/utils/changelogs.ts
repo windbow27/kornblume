@@ -1,6 +1,13 @@
 export const changelogs = [
   // Add more from top,
   {
+    date: "15/12/2026",
+    description: `
+        • Add Aisling, Ògail, and Bozzetto as unreleased arcanists. <br>
+        • Add Rubuska and Kaalaa Baunaa euphorias.
+        `
+  },
+  {
     date: "09/11/2026",
     description: `
         • Add Perchta and Evelyn as unreleased arcanists. <br>
