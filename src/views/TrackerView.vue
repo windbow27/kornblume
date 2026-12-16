@@ -25,7 +25,7 @@ const arcanists = useDataStore().arcanists;
 const isError = ref(false);
 const wrongTimestamps = ref<number[]>([]);
 // const selectedBannerType = ref('Limited');
-const selectedBannerType = ref('A Newly Hatched Chapter');
+const selectedBannerType = ref('The Unswerving Navigator');
 const pulls = ref<IPull[]>([]);
 const changelogsStore = useChangelogsStore();
 const tutorialButton = ref<HTMLButtonElement>(null!);
@@ -109,6 +109,7 @@ const berylPulls = createPullsByBannerType("On Fate's Cue");
 const heronPulls = createPullsByBannerType('Her Heart-Cut Spring');
 const twinsPulls = createPullsByBannerType('Analysis of Metallic Dramaturgy');
 const rhiannonPulls = createPullsByBannerType('A Newly Hatched Chapter');
+const huntswornLilyaPulls = createPullsByBannerType('The Unswerving Navigator');
 
 const limitedPulls = computed(() => {
   const filteredPulls = sortedPulls.value.filter(
@@ -134,7 +135,8 @@ const limitedPulls = computed(() => {
       pull.BannerType !== 'Her Heart-Cut Spring' &&
       pull.BannerType !== "From the Lake's Heart" &&
       pull.BannerType !== 'Analysis of Metallic Dramaturgy' &&
-      pull.BannerType !== 'A Newly Hatched Chapter'
+      pull.BannerType !== 'A Newly Hatched Chapter' &&
+      pull.BannerType !== 'The Unswerving Navigator'
   );
   return filteredPulls.map((pull, index) => {
     return {
@@ -598,11 +600,11 @@ const selectBannerType = (bannerType: string) => {
       <!-- Limited Placeholder -->
       <button
         v-bind:class="{
-          'border-button': selectedBannerType === 'A Newly Hatched Chapter'
+          'border-button': selectedBannerType === 'The Unswerving Navigator'
         }"
         class="text-white py-1 px-3 hover:bg-info rounded-md border-2 border-transparent"
-        @click="selectBannerType('A Newly Hatched Chapter')">
-        {{ $t('rhiannon') }}
+        @click="selectBannerType('The Unswerving Navigator')">
+        {{ $t('huntsworn-lilya') }}
       </button>
 
       <button
@@ -648,7 +650,8 @@ const selectBannerType = (bannerType: string) => {
                 selectedBannerType === 'Her Heart-Cut Spring' ||
                 selectedBannerType === 'From the Lake\'s Heart' ||
                 selectedBannerType === 'Analysis of Metallic Dramaturgy' ||
-                selectedBannerType === 'A Newly Hatched Chapter'
+                selectedBannerType === 'A Newly Hatched Chapter' ||
+                selectedBannerType === 'The Unswerving Navigator'
             }"
             class="text-white py-1 px-3 hover:bg-info rounded-md border-2 border-transparent">
             {{ $t('special') }}
@@ -878,6 +881,16 @@ const selectBannerType = (bannerType: string) => {
                 {{ $t('rhiannon') }}
               </button>
             </li>
+            <li>
+              <button
+                v-bind:class="{
+                  'border-button': selectedBannerType === 'The Unswerving Navigator'
+                }"
+                class="text-white py-1 px-3 hover:bg-info rounded-md w-full text-left border-2 border-transparent"
+                @click="selectBannerType('The Unswerving Navigator')">
+                {{ $t('huntsworn-lilya') }}
+              </button>
+            </li>
           </div>
         </ul>
       </div>
@@ -1069,6 +1082,14 @@ const selectBannerType = (bannerType: string) => {
       :isError="isError"
       :wrongTimestamps="wrongTimestamps"
       banner-type="A Newly Hatched Chapter" />
+    <TrackerBoard
+      v-if="selectedBannerType === 'The Unswerving Navigator'"
+      :text="$t('huntsworn-lilya')"
+      :pulls="huntswornLilyaPulls"
+      :allPulls="allPulls"
+      :isError="isError"
+      :wrongTimestamps="wrongTimestamps"
+      banner-type="The Unswerving Navigator" />
   </div>
 </template>
 

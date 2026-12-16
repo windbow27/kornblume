@@ -60,6 +60,7 @@ export const bannerList = [
   "The Future's Foundation",
   'The Reign of Flames Undying',
   'Lend an Ear to the Pond',
+  'To Be and to Burn',
 
   // standard
   'Amongst the Lake',
@@ -105,7 +106,9 @@ export const bannerList = [
   // The Twins
   'Analysis of Metallic Dramaturgy',
   // Rhiannon
-  'A Newly Hatched Chapter'
+  'A Newly Hatched Chapter',
+  // Huntsworn Lilya
+  'The Unswerving Navigator'
 ];
 
 export const bannerRateUp = [
@@ -168,7 +171,8 @@ export const bannerRateUp = [
   'Everecho',
   'Cornerstone',
   'Hedone',
-  'Narcissus'
+  'Narcissus',
+  'Drake'
 ];
 
 export const specialArcanists: string[] = [

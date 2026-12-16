@@ -1499,7 +1499,7 @@
   },
   {
     "Id": 10138,
-    "IsReleased": false,
+    "IsReleased": true,
     "Name": "Drake",
     "Rarity": 6,
     "Afflatus": "Beast",
@@ -2618,7 +2618,7 @@
   },
   {
     "Id": 10136,
-    "IsReleased": false,
+    "IsReleased": true,
     "Name": "Huntsworn Lilya",
     "Rarity": 6,
     "Afflatus": "Star",
@@ -44299,7 +44299,7 @@
   },
   {
     "Id": 10137,
-    "IsReleased": false,
+    "IsReleased": true,
     "Name": "Glyndŵr",
     "Rarity": 4,
     "Afflatus": "Beast",
