@@ -3,18 +3,18 @@ export const changelogs = [
   {
     date: '16/12/2026',
     description: `
-        • Add Huntsworn Lilya banner.
+        • Add Huntsworn Lilya and Drake banners.
         `
   },
   {
-    date: "15/12/2026",
+    date: '15/12/2026',
     description: `
         • Add Aisling, Ògail, and Bozzetto as unreleased arcanists. <br>
         • Add Rubuska and Kaalaa Baunaa euphorias.
         `
   },
   {
-    date: "09/11/2026",
+    date: '09/11/2026',
     description: `
         • Add Perchta and Evelyn as unreleased arcanists. <br>
         • Add Ulrich and Shamane euphorias.
